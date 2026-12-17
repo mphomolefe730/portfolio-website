@@ -67,9 +67,9 @@ function AboutMain(){
 							}) 
 						}
 						<div className='aboutHeroContainer'>
-							<div className='aboutHero informationPill'><h1>full</h1>stack developer</div>
+							<div className='aboutHero informationPill'><h1>Software</h1>Developer</div>
 							<div className='aboutHero informationPill'><h1>{dateV.getFullYear() - (dateV.getFullYear()-3)}+</h1>years experience</div>
-							<div className='aboutHero informationPill'><h1>Open</h1>to work</div>
+							<div className='aboutHero informationPill'><h1>ICT</h1>Governance</div>
 						</div>
 					</div>
 					

@@ -108,8 +108,7 @@ function HomePage() {
             <div className='mainContainer' style={{ display: !close ? 'none' : 'grid' }}>
                 <div className='elements company_name informationPill'>
                     <h1 style={{ margin: '0' }}>MPHO MOLEFE</h1>
-                    <div><span>Starred Project(s): </span> <a href="projects/Slip-to-Ledger-Automation" className='project'>Slip to Ledger Automation</a></div>
-                    <div><a href="/projects/Ecommerce-Connect" className='project'>Ecommerce Connect</a></div>
+                    <div><span>Starred Project(s): </span> <a href="projects/Enterprise-Knowledge-Search-Platform" className='project'>Enterprise Knowledge Search Platform</a></div>
                 </div>
                 <div className='elements informationPill' style={{ textAlign: 'center' }}>
                     <p>Latest Video:</p>

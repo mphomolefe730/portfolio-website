@@ -1,5 +1,39 @@
 [
 	{
+	"title": "Enterprise Knowledge Search Platform",
+	"description": "Designed and developed an AI-powered enterprise search solution capable of crawling websites, indexing organisational knowledge, retrieving relevant information, and generating grounded responses using Large Language Models and Retrieval-Augmented Generation (RAG).",
+	"image": "#",
+		"timeline": [
+			{
+				"date": "#",
+				"description": "#"
+			}
+		],
+		"function": [
+			{
+				"title": "#",
+				"description": "#",
+				"src": []
+			}
+		],
+		"resource_images": [
+			{
+				"title": "Docker",
+				"image_link": "https://raw.githubusercontent.com/mphomolefe730/portfolio-website/refs/heads/main/src/assets/logos/docker_logo.png"
+			},{
+				"title": "ExpressJs",
+				"image_link": "https://raw.githubusercontent.com/mphomolefe730/portfolio-website/refs/heads/main/src/assets/logos/expressjs_logo.png"
+			}
+		],
+		"type": "analysis",
+		"warning": false,
+		"project_status": "Done",
+		"project_link": "#",
+		"video_link": "#",
+		"category": ["all", "commercial"],
+		"last_update": "17 December 2026"
+	},
+	{
 		"title": "Slip-to-Ledger Automation",
 		"description": [
 			"A small home bakery I keep books for was losing hours every week to a painfully manual process: photograph a till slip, then manually retype every line item - date, store, price, discount, category - into an Excel cash-flow sheet. It's the kind of tedious, error-prone task that's exactly what LLMs with vision capabilities are good at removing, so I built a pipeline to do it instead.",
